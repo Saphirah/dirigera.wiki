@@ -1,7 +1,7 @@
-# Install the package:
+# Install the package
 `pip install dirigera`
 
-# Connecting to your hub:
+# Connecting to your hub
 ## Find the hub's IP address
 Log in to your router using http://192.168.178.1/, then search for devices in your network. Once you find the Dirigera hub, copy it's IP address.
 
@@ -10,7 +10,7 @@ Alternatively, if you have [NMap](https://nmap.org/) installed, do a quick scan 
 
 [Fing](https://play.google.com/store/apps/details?id=com.overlook.android.fing) is a great network scanner for your phone.
 
-## Generating a token:
+## Generating a token
 Type `generate-token <HUB_IP_ADDRESS>` in your console.
 Next, press the action button on your Dirigera, then hit enter. Copy the token from the console.
 
@@ -24,4 +24,4 @@ dirigera_hub = dirigera.Hub(
 
 You are now connected!
 
-# Controlling your lights:
+# Controlling your lights
